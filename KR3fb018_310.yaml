@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb018/tls/v1/juan/310
+seq: 310
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 七政臺曆
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb018.xml
+hash: sha256:c7a118176620c6de3c1a890b3fe3f8b5271e194d08ea7c66294ae77cbd0d0096

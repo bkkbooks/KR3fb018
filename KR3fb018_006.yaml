@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb018/tls/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 常氣晨刻昏刻日出日入
+  hash: sha256:778a0e9b6038c645601642c87d951b27af1ee09191c629c72a516475ad56a41c
+metadata:
+  title: 七政臺曆
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb018.xml
+hash: sha256:6d421105fc236345b8573162af72b243141a368c951805e60a702e0425d4001a
